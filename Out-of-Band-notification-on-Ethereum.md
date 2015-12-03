@@ -1,0 +1,17 @@
+### Out of Band notification on Ethereum
+
+**Use Case:** 
+As an owner of an Ethereum contract, I would like to get an out-of-band notification (SMS) before the contract spends Ether, for security.
+
+**Implementation:**
+* The spending contract (Wallet) is initialized with the address of an Oracle contract, and the owner's phone number.
+* When the Wallet contract is required to spend, the Oracle contract is notified with the phone # and transaction amount.
+* The Oracle Contract generates an event that is captured by the Oracle Server
+* The Oracle Server contacts the SMS Gateway with the proper SMS message, receives the SMS response and relays it to the Oracle Contract.
+* The Oracle Contract sends the reply to the Wallet Contract.  In case of a confirmation, the transaction is completed.  In case of a denial, the wallet is locked.
+
+**Enhancements**
+* Multiple Oracle Contract/Server pairs should be independently running.  The Wallet will contact a random Oracle for each spend, to reduce the risk of compromise.
+
+**Sequence diagram**
+![Seq Diag](http://i.imgur.com/fHMJPSx.png)
