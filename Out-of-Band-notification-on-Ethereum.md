@@ -1,6 +1,7 @@
 ### Out of Band notification on Ethereum
 
 **Use Case:** 
+
 As an owner of an Ethereum contract, I would like to get an out-of-band notification (SMS) before the contract spends Ether, for security.
 
 **Implementation:**
@@ -11,6 +12,7 @@ As an owner of an Ethereum contract, I would like to get an out-of-band notifica
 * The Oracle Contract sends the reply to the Wallet Contract.  In case of a confirmation, the transaction is completed.  In case of a denial, the wallet is locked.
 
 **Decentralization:**
+
 A centralized service like 'Oraclize.it' would be a single point of failure for both privacy and security, passing through phone # and transaction amounts.   Instead, a lightweight oracle should be deployed in multiple locations, similar to the Ethereum Alarm Clock.
 
 **Enhancements**
