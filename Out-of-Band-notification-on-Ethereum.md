@@ -13,7 +13,7 @@ As an owner of an Ethereum contract, I would like to get an out-of-band notifica
 
 **Decentralization:**
 
-A centralized service like 'Oraclize.it' would be a single point of failure for both privacy and security, passing through phone # and transaction amounts.   Instead, a lightweight oracle should be deployed in multiple locations, similar to the Ethereum Alarm Clock.
+A centralized service like 'Oraclize.it' would be a single point of failure for both privacy and security, passing through phone # and transaction amounts.   Instead, a privately-owned lightweight oracle should be deployed in multiple locations, similar to the Ethereum Alarm Clock.
 
 **Enhancements**
 * The oracle list and phone number can be set on construction and remain immutable, for security.
